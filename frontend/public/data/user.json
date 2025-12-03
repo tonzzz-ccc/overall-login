@@ -1,0 +1,20 @@
+[
+  {
+    "username": "admin",
+    "password": "1234",
+    "role": "admin",
+    "name": "Admin User"
+  },
+  {
+    "username": "349",
+    "password": "1234",
+    "role": "employee",
+    "name": "Triston Keith B. Molina"
+  },
+  {
+    "username":"069",
+    "password":"1234",
+    "role": "employee",
+    "name": "Sixty Nine"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "001",
+    "name": "KAKASHI HATAKE",
+    "position": "Team 7 Sensei",
+    "department": "KONOHA",
+    "contact": "09171234567"
+  },
+  {
+    "id": "002",
+    "name": "YAMI SUKEHIRO",
+    "position": "Black Bull Leader",
+    "department": "CLOVER KINGDOM",
+    "contact": "09182345678"
+  },
+  {
+    "id": "003",
+    "name": "FINRAL ROULACASE",
+    "position": "Spatial Magic Knight of Black Bull",
+    "department": "CLOVER KINGDOM",
+    "contact": "09182345678"
+  },
+  {
+    "id": "004",
+    "name": "NACHT FAUST",
+    "position": "Black Bull Vice Leader",
+    "department": "CLOVER KINGDOM",
+    "contact": "09182345678"
+  }
+]
